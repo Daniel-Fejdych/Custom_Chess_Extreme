@@ -1,0 +1,1 @@
+This is an open source project, Aiming to create a completely custom chess game engine, that allows any number of players, types and number of pieces, and board sizes. It will also support a wide range of enemy AIs.
